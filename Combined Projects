@@ -1,25 +1,16 @@
 git clone https://github.com/haleycossman/BME-2315.git
 cd BME-2315
 
-git clone https://github.com/haleycossman/Alzheimer-s-Project.git
-mv Alzheimer-s-Project BME-2315/
+git clone https://github.com/haleycossman/Alzheimer-s-Project.git Alzheimer
+git clone https://github.com/haleycossman/Lung-Fibrosis-Project.git Lung-Fibrosis
+git clone https://github.com/haleycossman/Lung-Cancer-Project.git Lung-Cancer
+git clone https://github.com/haleycossman/MERS-Spread-Project.git MERS-Spread
 
-git clone https://github.com/haleycossman/Lung-Fibrosis-Project.git
-mv Lung-Fibrosis-Project BME-2315/
-
-git clone https://github.com/haleycossman/Lung-Cancer-Project.git
-mv Lung-Cancer-Project BME-2315/
-
-git clone https://github.com/haleycossman/MERS-Spread-Project.git
-mv MERS-Spread-Project BME-2315/
-
-rm -rf Alzheimer-s-Project/.git
-rm -rf Lung-Fibrosis-Project/.git
-rm -rf Lung-Cancer-Project/.git
-rm -rf MERS-Spread-Project/.git
-
-Remove-Item -Recurse -Force Alzheimer-s-Project\.git
+Remove-Item -Recurse -Force Alzheimer\.git
+Remove-Item -Recurse -Force Lung-Fibrosis\.git
+Remove-Item -Recurse -Force Lung-Cancer\.git
+Remove-Item -Recurse -Force MERS-Spread\.git
 
 git add .
-git commit -m "Combine Module 1–4 into one repository"
+git commit -m "Combine Alzheimer, Lung Fibrosis, Lung Cancer, and MERS projects"
 git push origin main
