@@ -1,0 +1,25 @@
+git clone https://github.com/haleycossman/BME-2315.git
+cd BME-2315
+
+git clone https://github.com/haleycossman/Alzheimer-s-Project.git
+mv Alzheimer-s-Project BME-2315/
+
+git clone https://github.com/haleycossman/Lung-Fibrosis-Project.git
+mv Lung-Fibrosis-Project BME-2315/
+
+git clone https://github.com/haleycossman/Lung-Cancer-Project.git
+mv Lung-Cancer-Project BME-2315/
+
+git clone https://github.com/haleycossman/MERS-Spread-Project.git
+mv MERS-Spread-Project BME-2315/
+
+rm -rf Alzheimer-s-Project/.git
+rm -rf Lung-Fibrosis-Project/.git
+rm -rf Lung-Cancer-Project/.git
+rm -rf MERS-Spread-Project/.git
+
+Remove-Item -Recurse -Force Alzheimer-s-Project\.git
+
+git add .
+git commit -m "Combine Module 1–4 into one repository"
+git push origin main
